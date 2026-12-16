@@ -1,5 +1,5 @@
 {
-  "snapshot": "11 November 2026 (Asia/Hong_Kong)",
+  "snapshot": "16 December 2026 (Asia/Hong_Kong)",
   "note": "SEHK Main Board + GEM equity/ETF universe (codes 00001–09999, excluding 04xxx and 05xxx listed debt, 06000–06029, and 06751–06783 notes). Warrants, options, CBBCs, 1xxxx counters, and coupon tickers such as PRC B2710 are excluded. hasCache is true only when the issuer still has at least one paired filing after the build-time strip. Issuers with no remaining pairs are outside the hasCache universe and are omitted from the per-issuer filings files.",
   "stocks": [
     {
@@ -306,7 +306,7 @@
     {
       "c": "00053",
       "i": 83,
-      "n": "GUOCO GROUP",
+      "n": "GUOCO GP-100",
       "nt": "國浩集團",
       "hasCache": true
     },
@@ -376,7 +376,7 @@
     {
       "c": "00065",
       "i": 35207,
-      "n": "GRAND OCEAN-5K",
+      "n": "GRAND OCEAN AR",
       "nt": "弘海高新資源",
       "hasCache": true
     },
@@ -391,7 +391,7 @@
       "c": "00068",
       "i": 1000299467,
       "n": "MANYCORE TECH",
-      "nt": "MANYCORE TECH",
+      "nt": "群核科技",
       "hasCache": true
     },
     {
@@ -1391,7 +1391,7 @@
     {
       "c": "00241",
       "i": 428,
-      "n": "ALI HEALTH",
+      "n": "ALI HEALTH-500",
       "nt": "阿里健康",
       "hasCache": true
     },
@@ -1566,7 +1566,7 @@
     {
       "c": "00271",
       "i": 478,
-      "n": "ASIASEC PPT",
+      "n": "ASIASEC PPT-NEW",
       "nt": "亞證地產",
       "hasCache": true
     },
@@ -2182,7 +2182,7 @@
     {
       "c": "00381",
       "i": 765,
-      "n": "AOM INT'L",
+      "n": "AOM INT'L-NEW",
       "nt": "權識國際",
       "hasCache": true
     },
@@ -2569,13 +2569,6 @@
       "i": 943,
       "n": "UNITEDENERGY GP",
       "nt": "聯合能源集團",
-      "hasCache": true
-    },
-    {
-      "c": "00468",
-      "i": 56479,
-      "n": "GAPACK",
-      "nt": "紛美包裝",
       "hasCache": true
     },
     {
@@ -3384,13 +3377,6 @@
       "hasCache": true
     },
     {
-      "c": "00626",
-      "i": 1450,
-      "n": "PUBLIC FIN HOLD",
-      "nt": "大眾金融控股",
-      "hasCache": true
-    },
-    {
       "c": "00627",
       "i": 1451,
       "n": "VISION SYNERGY",
@@ -3829,13 +3815,6 @@
       "i": 10943,
       "n": "ATV HOLDINGS",
       "nt": "亞洲電視控股",
-      "hasCache": true
-    },
-    {
-      "c": "00708",
-      "i": 21615,
-      "n": "EVERG VEHICLE",
-      "nt": "恒大汽車",
       "hasCache": true
     },
     {
@@ -4310,7 +4289,7 @@
     {
       "c": "00810",
       "i": 1959,
-      "n": "CH CASTSON 81",
+      "n": "CH CASTSON-NEW",
       "nt": "中國鑄晨８１",
       "hasCache": true
     },
@@ -4583,7 +4562,7 @@
     {
       "c": "00858",
       "i": 2040,
-      "n": "EXTRAWELL PHAR",
+      "n": "EXTRAWELL P-NEW",
       "nt": "精優藥業",
       "hasCache": true
     },
@@ -4807,8 +4786,8 @@
     {
       "c": "00899",
       "i": 2122,
-      "n": "ZHONG JIA GX",
-      "nt": "中加國信",
+      "n": "YOU YOU HLDGS",
+      "nt": "友友控股",
       "hasCache": true
     },
     {
@@ -5159,6 +5138,13 @@
       "i": 49675,
       "n": "CHIHO ENV",
       "nt": "齊合環保",
+      "hasCache": true
+    },
+    {
+      "c": "00977",
+      "i": 1000325572,
+      "n": "KUXIN",
+      "nt": "酷芯",
       "hasCache": true
     },
     {
@@ -7502,7 +7488,7 @@
     {
       "c": "01440",
       "i": 1000070839,
-      "n": "STAR SHINE HLDG",
+      "n": "STAR SHINE-NEW",
       "nt": "應星控股",
       "hasCache": true
     },
@@ -7726,8 +7712,8 @@
     {
       "c": "01489",
       "i": 1000167850,
-      "n": "GC CONSTRUCTION",
-      "nt": "GC CONSTRUCTION",
+      "n": "WISEWIN INNOTEC",
+      "nt": "智盈科創",
       "hasCache": true
     },
     {
@@ -7978,8 +7964,8 @@
     {
       "c": "01546",
       "i": 165181,
-      "n": "THELLOY DEV",
-      "nt": "德萊建業",
+      "n": "FORTUNE PEACE D",
+      "nt": "裕和建業",
       "hasCache": true
     },
     {
@@ -8055,7 +8041,7 @@
     {
       "c": "01560",
       "i": 142609,
-      "n": "STAR GROUP-NEW",
+      "n": "STAR GROUP ASIA",
       "nt": "星星集團",
       "hasCache": true
     },
@@ -8538,8 +8524,8 @@
     {
       "c": "01657",
       "i": 1000029241,
-      "n": "SG GROUP HLDGS",
-      "nt": "樺欣控股",
+      "n": "SEFON HOLDINGS",
+      "nt": "四方偉業控股",
       "hasCache": true
     },
     {
@@ -8559,7 +8545,7 @@
     {
       "c": "01661",
       "i": 90740,
-      "n": "CH FRONTIER TEC",
+      "n": "CH FRONTIER-2K",
       "nt": "中國前沿科技集團",
       "hasCache": true
     },
@@ -8867,7 +8853,7 @@
     {
       "c": "01719",
       "i": 174578,
-      "n": "CIL GROUP",
+      "n": "CIL GROUP-10K",
       "nt": "中國通商集團",
       "hasCache": true
     },
@@ -8958,8 +8944,8 @@
     {
       "c": "01735",
       "i": 181616,
-      "n": "CENTRAL NEW EGY",
-      "nt": "中環新能源",
+      "n": "CENTRAL AI",
+      "nt": "中環智算",
       "hasCache": true
     },
     {
@@ -9553,7 +9539,7 @@
     {
       "c": "01842",
       "i": 1000000342,
-      "n": "GROWN UP GP-NEW",
+      "n": "GROWN UP GROUP",
       "nt": "植華集團",
       "hasCache": true
     },
@@ -10694,8 +10680,8 @@
     {
       "c": "02080",
       "i": 97032,
-      "n": "AUX INTL",
-      "nt": "奧克斯國際",
+      "n": "ISUCAL",
+      "nt": "嶼算科技",
       "hasCache": true
     },
     {
@@ -11737,7 +11723,7 @@
     {
       "c": "02299",
       "i": 62353,
-      "n": "BILLION IND-NEW",
+      "n": "BILLION IND",
       "nt": "百宏實業",
       "hasCache": true
     },
@@ -12381,7 +12367,7 @@
     {
       "c": "02432",
       "i": 1000243257,
-      "n": "DOBOT",
+      "n": "DOBOT-100",
       "nt": "越疆",
       "hasCache": true
     },
@@ -12397,6 +12383,13 @@
       "i": 1000174814,
       "n": "LX TECHNOLOGY",
       "nt": "凌雄科技",
+      "hasCache": true
+    },
+    {
+      "c": "02437",
+      "i": 1000307257,
+      "n": "TANBOER",
+      "nt": "坦博爾",
       "hasCache": true
     },
     {
@@ -12545,13 +12538,6 @@
       "n": "APAC RES W2712",
       "nt": "亞太資源二七十二",
       "hasCache": false
-    },
-    {
-      "c": "02479",
-      "i": 1000216611,
-      "n": "TIANJUDIHE",
-      "nt": "天聚地合",
-      "hasCache": true
     },
     {
       "c": "02480",
@@ -13781,7 +13767,7 @@
     {
       "c": "02723",
       "i": 1000301620,
-      "n": "DEEPZERO-NEW",
+      "n": "DEEPZERO",
       "nt": "深演智能",
       "hasCache": true
     },
@@ -13872,7 +13858,7 @@
     {
       "c": "02797",
       "i": 1000308601,
-      "n": "QIYUNSHAN FOOD",
+      "n": "QIYUNSHAN-100",
       "nt": "齊雲山食品",
       "hasCache": true
     },
@@ -15424,6 +15410,13 @@
       "hasCache": true
     },
     {
+      "c": "03364",
+      "i": 1000324389,
+      "n": "YUEN KEE FOOD",
+      "nt": "袁記食品",
+      "hasCache": true
+    },
+    {
       "c": "03366",
       "i": 9995,
       "n": "OCT (ASIA)",
@@ -15594,15 +15587,15 @@
     {
       "c": "03412",
       "i": 1000225807,
-      "n": "A DOO PAYMENTS",
-      "nt": "Ａ都會電子支付",
+      "n": "A VGROWTH DP",
+      "nt": "Ａ滙升電子支付",
       "hasCache": true
     },
     {
       "c": "03413",
       "i": 1000225808,
-      "n": "A DOO AI",
-      "nt": "Ａ都會人工智能",
+      "n": "A VGROWTH AI",
+      "nt": "Ａ滙升人工智能",
       "hasCache": true
     },
     {
@@ -15664,8 +15657,8 @@
     {
       "c": "03423",
       "i": 1000253867,
-      "n": "CMS HS TECH",
-      "nt": "招商恒生科技",
+      "n": "CMSVP HSTUSSN",
+      "nt": "招商惠理恒科美半",
       "hasCache": true
     },
     {
@@ -15678,8 +15671,8 @@
     {
       "c": "03426",
       "i": 1000225809,
-      "n": "A DOO WEB3",
-      "nt": "Ａ都會ＷＥＢ３",
+      "n": "A VGROWTH WEB3",
+      "nt": "Ａ滙升ＷＥＢ３",
       "hasCache": true
     },
     {
@@ -15979,8 +15972,8 @@
     {
       "c": "03489",
       "i": 1000272541,
-      "n": "EFUND AI",
-      "nt": "易方達ＡＩ",
+      "n": "EFUND HKUS AI",
+      "nt": "易方達港美ＡＩ",
       "hasCache": true
     },
     {
@@ -16068,10 +16061,24 @@
       "hasCache": true
     },
     {
+      "c": "03551",
+      "i": 1000323561,
+      "n": "CAM CNH BOND",
+      "nt": "華夏人民幣債",
+      "hasCache": true
+    },
+    {
       "c": "03555",
       "i": 1000313715,
       "n": "AGX HSDIV ENH",
       "nt": "ＡＧＸ恒息增",
+      "hasCache": true
+    },
+    {
+      "c": "03556",
+      "i": 1000322944,
+      "n": "GT BTC",
+      "nt": "高騰比特幣",
       "hasCache": true
     },
     {
@@ -16231,7 +16238,7 @@
     {
       "c": "03636",
       "i": 1000286592,
-      "n": "JINXUN RES-500",
+      "n": "JINXUN RESOURCE",
       "nt": "金潯資源",
       "hasCache": true
     },
@@ -16401,6 +16408,13 @@
       "i": 190682,
       "n": "INKEVERSE",
       "nt": "映宇宙",
+      "hasCache": true
+    },
+    {
+      "c": "03707",
+      "i": 1000325573,
+      "n": "SSI NEWMATERIAL",
+      "nt": "貝斯特材",
       "hasCache": true
     },
     {
@@ -16784,7 +16798,7 @@
     {
       "c": "03919",
       "i": 166830,
-      "n": "GOLDENPOWER-2K",
+      "n": "GOLDENPOWER",
       "nt": "金力集團",
       "hasCache": true
     },
@@ -17015,8 +17029,8 @@
     {
       "c": "06063",
       "i": 1000029244,
-      "n": "LOTUS HORIZON",
-      "nt": "智中國際",
+      "n": "CHINA DAIRY",
+      "nt": "中國乳業",
       "hasCache": true
     },
     {
@@ -17134,7 +17148,7 @@
     {
       "c": "06108",
       "i": 125850,
-      "n": "NEW RAY MED-10K",
+      "n": "NEW RAY MEDIC",
       "nt": "新銳醫藥",
       "hasCache": true
     },
@@ -17246,7 +17260,7 @@
     {
       "c": "06162",
       "i": 209854,
-      "n": "TR INTERIOR-NEW",
+      "n": "TR INTERIORS",
       "nt": "天瑞汽車內飾",
       "hasCache": true
     },
@@ -17416,13 +17430,6 @@
       "i": 1000168724,
       "n": "FLOWING CLOUD",
       "nt": "飛天雲動",
-      "hasCache": true
-    },
-    {
-      "c": "06611",
-      "i": 1000102033,
-      "n": "SANXUN GROUP",
-      "nt": "三巽集團",
       "hasCache": true
     },
     {
@@ -17710,6 +17717,13 @@
       "i": 1000308817,
       "n": "BEFAR GROUP",
       "nt": "濱化股份",
+      "hasCache": true
+    },
+    {
+      "c": "06800",
+      "i": 1000326446,
+      "n": "RAYSON",
+      "nt": "晶存科技",
       "hasCache": true
     },
     {
@@ -18287,6 +18301,13 @@
       "hasCache": true
     },
     {
+      "c": "07225",
+      "i": 1000326334,
+      "n": "XL2EFUND HKTECH",
+      "nt": "ＸＬ二易方達港科",
+      "hasCache": true
+    },
+    {
       "c": "07226",
       "i": 1000068239,
       "n": "XL2CSOPHSTECH",
@@ -18305,6 +18326,13 @@
       "i": 1000152421,
       "n": "XL2 BOS CHINEXT",
       "nt": "ＸＬ二博時中創業",
+      "hasCache": true
+    },
+    {
+      "c": "07248",
+      "i": 1000324667,
+      "n": "FL2GXKOSPI200",
+      "nt": "ＦＬ二ＧＸ韓國",
       "hasCache": true
     },
     {
@@ -18420,6 +18448,20 @@
       "hasCache": true
     },
     {
+      "c": "07525",
+      "i": 1000326335,
+      "n": "XI2EFUND HKTECH",
+      "nt": "ＸＩ二易方達港科",
+      "hasCache": true
+    },
+    {
+      "c": "07548",
+      "i": 1000324668,
+      "n": "FI2GXKOSPI200",
+      "nt": "ＦＩ二ＧＸ韓",
+      "hasCache": true
+    },
+    {
       "c": "07552",
       "i": 1000068240,
       "n": "XI2CSOPHSTECH",
@@ -18473,6 +18515,13 @@
       "i": 1000320655,
       "n": "XINDE SEMI",
       "nt": "芯德半導體",
+      "hasCache": true
+    },
+    {
+      "c": "07682",
+      "i": 1000326696,
+      "n": "JPJ TCM",
+      "nt": "保濟元和ＴＣＭ",
       "hasCache": true
     },
     {
@@ -19036,13 +19085,6 @@
       "hasCache": true
     },
     {
-      "c": "08130",
-      "i": 5310,
-      "n": "DADI INTL GROUP",
-      "nt": "大地國際集團",
-      "hasCache": true
-    },
-    {
       "c": "08131",
       "i": 5311,
       "n": "NOVATECH INTEL",
@@ -19101,8 +19143,8 @@
     {
       "c": "08146",
       "i": 188590,
-      "n": "GRACEWINE",
-      "nt": "怡園酒業",
+      "n": "CBF HOLDINGS",
+      "nt": "壹玖控股",
       "hasCache": true
     },
     {
@@ -19157,7 +19199,7 @@
     {
       "c": "08159",
       "i": 5329,
-      "n": "CU VENTURE-NEW",
+      "n": "CU VENTURE INV",
       "nt": "新華聯合投資",
       "hasCache": true
     },
@@ -19201,13 +19243,6 @@
       "i": 5337,
       "n": "ECO-TEK HLDGS",
       "nt": "環康集團",
-      "hasCache": true
-    },
-    {
-      "c": "08172",
-      "i": 5339,
-      "n": "LAJIN ENT",
-      "nt": "拉近網娛",
       "hasCache": true
     },
     {
@@ -19339,7 +19374,7 @@
     {
       "c": "08206",
       "i": 5362,
-      "n": "S ROBOT EDU-NEW",
+      "n": "S ROBOT EDU",
       "nt": "神通機器人教育",
       "hasCache": true
     },
@@ -19465,7 +19500,7 @@
     {
       "c": "08239",
       "i": 5377,
-      "n": "CAPITAL FIN-NEW",
+      "n": "CAPITAL FIN",
       "nt": "首都金融控股",
       "hasCache": true
     },
@@ -19661,7 +19696,7 @@
     {
       "c": "08297",
       "i": 150875,
-      "n": "OCEAN STAR TECH",
+      "n": "OCEAN STAR-NEW",
       "nt": "海納星空科技",
       "hasCache": true
     },
@@ -19997,7 +20032,7 @@
     {
       "c": "08401",
       "i": 180965,
-      "n": "HUA XIA WATER",
+      "n": "HUA XIA-NEW",
       "nt": "華夏水務集團",
       "hasCache": true
     },
@@ -20265,13 +20300,6 @@
       "i": 176389,
       "n": "MI MING MART",
       "nt": "彌明生活百貨",
-      "hasCache": true
-    },
-    {
-      "c": "08475",
-      "i": 194141,
-      "n": "E-STATION GTECH",
-      "nt": "易站綠色科技",
       "hasCache": true
     },
     {
@@ -21010,6 +21038,13 @@
       "hasCache": false
     },
     {
+      "c": "09248",
+      "i": 1000324669,
+      "n": "FL2GXKOSPI200-U",
+      "nt": "ＦＬ二ＧＸ韓國Ｕ",
+      "hasCache": false
+    },
+    {
       "c": "09403",
       "i": 1000170373,
       "n": "CAM HSI ESG-U",
@@ -21189,6 +21224,13 @@
       "i": 1000275602,
       "n": "A VP USD MM-U",
       "nt": "Ａ惠理美元－Ｕ",
+      "hasCache": false
+    },
+    {
+      "c": "09548",
+      "i": 1000324670,
+      "n": "FI2GXKOSPI200-U",
+      "nt": "ＦＩ二ＧＸ韓－Ｕ",
       "hasCache": false
     },
     {
@@ -21719,8 +21761,8 @@
     {
       "c": "09893",
       "i": 1000247350,
-      "n": "PIZU GROUP",
-      "nt": "比優集團",
+      "n": "PIZU HOLDINGS",
+      "nt": "比優控股",
       "hasCache": true
     },
     {
@@ -21903,6 +21945,13 @@
       "i": 1000038320,
       "n": "KINTOR PHARMA-B",
       "nt": "開拓藥業－Ｂ",
+      "hasCache": true
+    },
+    {
+      "c": "09941",
+      "i": 1000322945,
+      "n": "SINOTAUPHARMA-B",
+      "nt": "先通醫藥－Ｂ",
       "hasCache": true
     },
     {
