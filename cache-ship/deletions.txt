@@ -1,0 +1,8 @@
+filings/00/00468.json.gz
+filings/00/00626.json.gz
+filings/00/00708.json.gz
+filings/02/02479.json.gz
+filings/06/06611.json.gz
+filings/08/08130.json.gz
+filings/08/08172.json.gz
+filings/08/08475.json.gz
