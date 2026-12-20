@@ -1,5 +1,5 @@
 {
-  "snapshot": "16 December 2026 (Asia/Hong_Kong)",
+  "snapshot": "20 December 2026 (Asia/Hong_Kong)",
   "note": "SEHK Main Board + GEM equity/ETF universe (codes 00001–09999, excluding 04xxx and 05xxx listed debt, 06000–06029, and 06751–06783 notes). Warrants, options, CBBCs, 1xxxx counters, and coupon tickers such as PRC B2710 are excluded. hasCache is true only when the issuer still has at least one paired filing after the build-time strip. Issuers with no remaining pairs are outside the hasCache universe and are omitted from the per-issuer filings files.",
   "stocks": [
     {
@@ -2182,7 +2182,7 @@
     {
       "c": "00381",
       "i": 765,
-      "n": "AOM INT'L-NEW",
+      "n": "AOM INT'L",
       "nt": "權識國際",
       "hasCache": true
     },
@@ -13858,7 +13858,7 @@
     {
       "c": "02797",
       "i": 1000308601,
-      "n": "QIYUNSHAN-100",
+      "n": "QIYUNSHAN FOOD",
       "nt": "齊雲山食品",
       "hasCache": true
     },
@@ -16786,6 +16786,13 @@
       "i": 1000061299,
       "n": "KWG LIVING",
       "nt": "合景悠活",
+      "hasCache": true
+    },
+    {
+      "c": "03917",
+      "i": 1000326333,
+      "n": "KUNLUN MATERIAL",
+      "nt": "昆侖新材",
       "hasCache": true
     },
     {
@@ -21665,6 +21672,13 @@
       "i": 1000113244,
       "n": "HELENS",
       "nt": "海倫司",
+      "hasCache": true
+    },
+    {
+      "c": "09875",
+      "i": 1000327358,
+      "n": "ALKAIDSEMI",
+      "nt": "瑤芯微",
       "hasCache": true
     },
     {
