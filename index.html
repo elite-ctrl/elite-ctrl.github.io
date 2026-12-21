@@ -22,7 +22,7 @@
   <meta property="og:image" content="https://ledgerlexlanguagestudio.net/og-share.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="LedgerLex — Financial storytelling that never drops a language">
+  <meta property="og:image:alt" content="LedgerLex — Financial storytelling from the desk that never drops a language">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Hong Kong Financial Translation — Funds, IPO, IR | LedgerLex">
   <meta name="twitter:description" content="Hong Kong financial translation desk for funds, listed reporting, IPO, and IR. Share the language pair in your brief. We confirm coverage with the quote. Priced before you commit.">
@@ -65,22 +65,34 @@
       "url": "https://ledgerlexlanguagestudio.net/"
     },
     {
+      "@type": "WebPage",
+      "name": "Hong Kong Financial Translation — Funds, IPO, IR | LedgerLex",
+      "headline": "Hong Kong Financial Translation — Funds, IPO, IR | LedgerLex",
+      "url": "https://ledgerlexlanguagestudio.net/",
+      "description": "Hong Kong financial translation desk for funds, listed reporting, IPO, and IR. Share the language pair in your brief. We confirm coverage with the quote. Priced before you commit.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "LedgerLex Language Studio",
+        "url": "https://ledgerlexlanguagestudio.net/"
+      }
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What kind of desk is LedgerLex?",
+          "name": "What kind of studio is LedgerLex?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A specialist financial language studio, not a generalist agency. Ten years on the desk. Boutique judgment for market storytelling that has to hold under scrutiny."
+            "text": "A specialist financial language studio, not a generalist agency, with ten years in financial translation. We focus on documents that investors and regulators read closely."
           }
         },
         {
           "@type": "Question",
-          "name": "Which languages does the desk cover?",
+          "name": "Which languages do you cover?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Financial storytelling that never drops a language. Share the language pair in your brief and we confirm coverage with the quote."
+            "text": "Tell us the language pair in your brief and we confirm coverage with the quote."
           }
         },
         {
@@ -96,7 +108,7 @@
           "name": "What is the short pilot?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A short pilot on a live job, with no fee for that pilot slice, so you can feel the house voice before a larger engagement."
+            "text": "A short pilot on a live job, with no fee for that pilot, so you can judge our work before a larger engagement."
           }
         },
         {
@@ -104,7 +116,7 @@
           "name": "How is confidentiality handled?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Material stays inside the desk workflow. NDAs and client confidentiality terms are available before files move. Ask when you engage."
+            "text": "Material stays within our own workflow. NDAs and client confidentiality terms are available before files move. Ask when you engage."
           }
         },
         {
@@ -579,13 +591,6 @@
       gap: 12px;
     }
 
-    .hero__cta-tools {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-    }
-
     @media (min-width: 768px) {
       .hero__cta { margin-top: 32px; }
     }
@@ -686,8 +691,6 @@
         margin-top: 24px;
       }
 
-      .hero__cta-tools { justify-content: flex-start; }
-
       .hero__paths {
         grid-template-columns: 1fr;
         gap: 16px;
@@ -758,6 +761,27 @@
 
 
 
+
+    /* One yellow action in the hero; desk tools as quiet links */
+    .hero__links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 24px;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 20px;
+    }
+    .hero__links a {
+      color: var(--ink);
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+    .hero__links a:hover { background: var(--yellow); }
+    @media (min-width: 900px) {
+      .hero__links { justify-content: flex-start; }
+    }
 
     /* —— Hero visual panel (audit item 7) —— */
     .hero-visual {
@@ -1157,7 +1181,7 @@
 
     .tagline .word {
       display: inline-block;
-      color: rgba(0, 0, 0, 0.28);
+      color: rgba(0, 0, 0, 0.62);
       transition: color 700ms var(--ease);
       margin: 0 0.1em;
     }
@@ -1877,10 +1901,12 @@
             <a href="#language-watchdog">Language Watchdog</a>
             <a href="#call-the-ledger">Call the Ledger</a>
             <a href="#call-the-gaps">Call the Gaps</a>
+            <a href="#board-meeting-heatmap">Board meeting heat map</a>
+            <a href="#printer-index">Printer index</a>
+            <a href="#bilingual-filings">Bilingual filings</a>
             <a href="#pricing">Pricing</a>
             <a href="#faq">FAQ</a>
             <a href="#engage">Engage the Studio</a>
-            <a href="board-meeting-heatmap.html">Board meeting heat map</a>
           </div>
         </div>
         <div class="topnav__item" role="listitem">
@@ -1889,6 +1915,8 @@
             <a href="figure-checker.html">Call the Ledger <span class="nav-beta">Beta</span></a>
             <a href="call-the-gaps.html">Call the Gaps <span class="nav-beta">Beta</span></a>
             <a href="board-meeting-heatmap.html">Board meeting heat map <span class="nav-beta">Beta</span></a>
+            <a href="printer-index.html">Printer index <span class="nav-beta">Beta</span></a>
+            <a href="bilingual-hkex-filings.html">Bilingual filings <span class="nav-beta">Beta</span></a>
           </div>
         </div>
         <div class="topnav__item" role="listitem">
@@ -1901,6 +1929,8 @@
           <button type="button" class="topnav__trigger" id="topnav-desk-btn" aria-expanded="false" aria-controls="topnav-desk-menu" aria-haspopup="true">Desk</button>
           <div class="topnav__menu" id="topnav-desk-menu" role="group" aria-labelledby="topnav-desk-btn" hidden>
             <a href="trainee.html">Trainee</a>
+            <a href="financial-translation.html">Finance</a>
+            <a href="trade-in-words.html">Trade in Words</a>
           </div>
         </div>
       </div>
@@ -1930,16 +1960,20 @@
         <a href="#language-watchdog"><span class="page-index__num" aria-hidden="true">06</span>Language Watchdog</a>
         <a href="#call-the-ledger"><span class="page-index__num" aria-hidden="true">07</span>Call the Ledger</a>
         <a href="#call-the-gaps"><span class="page-index__num" aria-hidden="true">08</span>Call the Gaps</a>
-        <a href="#pricing"><span class="page-index__num" aria-hidden="true">09</span>Pricing</a>
-        <a href="#faq"><span class="page-index__num" aria-hidden="true">10</span>FAQ</a>
-        <a href="#engage"><span class="page-index__num" aria-hidden="true">11</span>Engage the Studio</a>
-        <a href="board-meeting-heatmap.html"><span class="page-index__num" aria-hidden="true">12</span>Board meeting heat map</a>
+        <a href="#board-meeting-heatmap"><span class="page-index__num" aria-hidden="true">09</span>Board meeting heat map</a>
+        <a href="#printer-index"><span class="page-index__num" aria-hidden="true">10</span>Printer index</a>
+        <a href="#bilingual-filings"><span class="page-index__num" aria-hidden="true">11</span>Bilingual filings</a>
+        <a href="#pricing"><span class="page-index__num" aria-hidden="true">12</span>Pricing</a>
+        <a href="#faq"><span class="page-index__num" aria-hidden="true">13</span>FAQ</a>
+        <a href="#engage"><span class="page-index__num" aria-hidden="true">14</span>Engage the Studio</a>
       </div>
       <div class="sitemap-group">
         <p class="sitemap-label">Tools</p>
         <a href="figure-checker.html">Call the Ledger <span class="nav-beta">Beta</span></a>
         <a href="call-the-gaps.html">Call the Gaps <span class="nav-beta">Beta</span></a>
         <a href="board-meeting-heatmap.html">Board meeting heat map <span class="nav-beta">Beta</span></a>
+        <a href="printer-index.html">Printer index <span class="nav-beta">Beta</span></a>
+        <a href="bilingual-hkex-filings.html">Bilingual filings <span class="nav-beta">Beta</span></a>
       </div>
       <div class="sitemap-group">
         <p class="sitemap-label">Journal</p>
@@ -1968,37 +2002,28 @@
           <div class="hero__copy reveal">
             <h1 class="hero__title">
               <span>Financial storytelling</span>
-              <span>that never drops</span>
-              <span>a language</span>
+              <span>from the desk that</span>
+              <span>never drops a language</span>
             </h1>
 
-            <p class="hero__sub">A specialist financial language studio for storytelling across funds, listed reporting, IPO, and IR. Boutique desk judgment for copy that has to hold under market pressure.</p>
+            <p class="hero__sub">A specialist studio for Hong Kong fund, listed reporting, IPO, and IR translation, with browser tools we built for checking bilingual packs.</p>
 
             <div class="hero__cta">
               <a class="btn btn--lg" href="mailto:elite@ledgerlexlanguagestudio.com?subject=Studio%20enquiry">Engage the Studio</a>
-              <div class="hero__cta-tools">
-                <a class="btn btn--lg btn--cream" href="figure-checker.html">Try Call the Ledger</a>
-                <a class="btn btn--lg btn--cream" href="call-the-gaps.html">Try Call the Gaps</a>
-              </div>
-              <a class="btn btn--lg btn--cream" href="#language-watchdog">Learn what makes us stand out</a>
+              <p class="hero__links"><a href="figure-checker.html">Try Call the Ledger</a><a href="call-the-gaps.html">Try Call the Gaps</a></p>
             </div>
           </div>
 
           <div class="hero__paths" aria-label="Paths">
             <article class="hero-path">
-              <h2 class="hero-path__title">Work with us</h2>
-              <p class="hero-path__body">Brief the desk for the four lanes.</p>
-              <a class="btn" href="#engage">Engage the Studio</a>
-            </article>
-            <article class="hero-path">
               <h2 class="hero-path__title">Join our journey</h2>
               <p class="hero-path__body">Part-time, remote practice on a Hong Kong financial language desk.</p>
-              <a class="btn" href="trainee.html">Language Trainee</a>
+              <a class="btn btn--cream" href="trainee.html">Language Trainee</a>
             </article>
             <article class="hero-path">
               <h2 class="hero-path__title">Lost in the context</h2>
               <p class="hero-path__body">Language Watchdog and The Trade in Words: when a metaphor or a filing parallel is lost.</p>
-              <a class="btn" href="language-watchdog.html">Language Watchdog</a>
+              <a class="btn btn--cream" href="language-watchdog.html">Language Watchdog</a>
             </article>
           </div>
         </div>
@@ -2007,7 +2032,7 @@
           <div class="proof-strip" role="list" aria-label="Desk proof points">
             <span class="proof-chip" role="listitem"><span class="dot dot--sm" aria-hidden="true"></span>10 years on the desk</span>
             <span class="proof-chip" role="listitem"><span class="dot dot--sm" aria-hidden="true"></span>Priced before you commit</span>
-            <span class="proof-chip" role="listitem"><span class="dot dot--sm" aria-hidden="true"></span>Pilot slice, no fee</span>
+            <span class="proof-chip" role="listitem"><span class="dot dot--sm" aria-hidden="true"></span>Short pilot, no fee</span>
           </div>
           <div class="hero-visual">
             <div class="hero-visual__frame">
@@ -2069,14 +2094,14 @@
     <section class="section" id="benefits" aria-labelledby="benefits-title">
       <div class="wrap">
         <div class="reveal">
-          <p class="eyebrow">Why the desk</p>
+          <p class="eyebrow">Why LedgerLex</p>
           <h2 class="section-title" id="benefits-title">What you get on every brief</h2>
-          <p class="section-lede">Boutique judgment for financial storytelling that has to hold under market pressure.</p>
+          <p class="section-lede">Careful financial translation for documents that investors and regulators read closely.</p>
           <div class="benefit-list">
             <div class="benefit">
               <span class="dot" aria-hidden="true"></span>
               <div>
-                <p class="benefit__lead">House voice that survives the cycle</p>
+                <p class="benefit__lead">One voice, start to finish</p>
                 <p class="benefit__body">Tone, register, and market metaphors stay consistent from draft through delivery so the story reads as one house, not a patchwork.</p>
               </div>
             </div>
@@ -2084,18 +2109,17 @@
               <span class="dot" aria-hidden="true"></span>
               <div>
                 <p class="benefit__lead">Regulatory fluency as the baseline, not the upsell</p>
-                <p class="benefit__body">Listed reporting and capital markets language is the day job. Precision is built into the desk, not bolted on after the fact.</p>
+                <p class="benefit__body">Listed reporting and capital markets language is the day job. Precision is built in from the start.</p>
               </div>
             </div>
             <div class="benefit">
               <span class="dot" aria-hidden="true"></span>
               <div>
-                <p class="benefit__lead">Speed without the agency fog</p>
-                <p class="benefit__body">Clear scope and timing, locked in the quote. No layers between you and the desk that does the work.</p>
+                <p class="benefit__lead">Speed without middlemen</p>
+                <p class="benefit__body">Scope and timing are locked in the quote, and you deal directly with the people doing the translation.</p>
               </div>
             </div>
           </div>
-          <p class="desk-note">Where the ledger meets the lexicon. A specialist desk for financial storytelling that never drops a language.</p>
         </div>
       </div>
     </section>
@@ -2105,8 +2129,8 @@
       <div class="wrap">
         <div class="reveal">
           <p class="eyebrow" style="background:var(--surface);">Coverage</p>
-          <h2 class="section-title" id="coverage-title">Where the desk works</h2>
-          <p class="section-lede" style="color:var(--ink);">Four lanes. Same voice standards on every one.</p>
+          <h2 class="section-title" id="coverage-title">What we translate</h2>
+          <p class="section-lede" style="color:var(--ink);">Four areas, one set of voice standards.</p>
           <div class="cov-grid">
             <div class="cov-card">
               <p class="cov-card__title">Funds and ETFs</p>
@@ -2122,10 +2146,10 @@
             </div>
             <div class="cov-card">
               <p class="cov-card__title">IR</p>
-              <p class="cov-card__body">Investor decks, press releases, and ongoing IR storytelling that stays on brand across markets and cycles.</p>
+              <p class="cov-card__body">Investor decks, press releases, and ongoing IR communications that stay on brand across markets and cycles.</p>
             </div>
           </div>
-          <p class="quiet-link"><a href="financial-translation.html">Hong Kong finance translation services</a></p>
+          <p class="quiet-link"><a href="financial-translation.html">Hong Kong financial translation</a></p>
         </div>
       </div>
     </section>
@@ -2136,7 +2160,7 @@
         <div class="reveal">
           <p class="eyebrow">Process</p>
           <h2 class="section-title" id="how-title">How it works</h2>
-          <p class="section-lede">Three steps from brief to delivery. No agency fog in between.</p>
+          <p class="section-lede">Three steps from brief to delivery.</p>
           <ol class="steps">
             <li class="step">
               <span class="step__n" aria-hidden="true">1</span>
@@ -2150,7 +2174,7 @@
             </li>
             <li class="step">
               <span class="step__n" aria-hidden="true">3</span>
-              <span class="step__label">Desk Delivers</span>
+              <span class="step__label">We Deliver</span>
               <p class="step__body">Machine translation plus a human edit (post-edit), the MTPE tier, with boutique judgment on market metaphors. One house voice through to final files.</p>
             </li>
           </ol>
@@ -2194,22 +2218,22 @@
           <article class="case-card case-card--journal">
             <p class="eyebrow eyebrow--journal">Journal</p>
             <h2 class="case-card__title" id="language-watchdog-title">Language Watchdog</h2>
-            <p class="case-card__lede">Latest from the journal: desk notes on EN≠TC and filing parallel misses — language that has to hold under pressure.</p>
-            <p class="case-card__hook">Newest entry — Nongfu Spring (09633): fluent English changes the disclosure. The 2024 annual results announcement renders <span lang="zh-Hant">處置</span> as prosecution.</p>
-            <div class="case-compare" role="group" aria-label="Prosecution contrast">
+            <p class="case-card__lede">Latest from the journal: notes on English and Chinese versions that say different things, and on steps that drop out of bilingual filings.</p>
+            <p class="case-card__hook">Newest entry — BYD Electronic (00285): six translation pitfalls in the 2024 interim results. The English can read a third-party forecast as the Group’s own.</p>
+            <div class="case-compare" role="group" aria-label="Forecast attribution contrast">
               <div class="case-compare__item case-compare__item--wrong">
                 <p class="case-compare__label">Source (TC)</p>
-                <p class="case-compare__zh" lang="zh-Hant">進行了處置</p>
-                <p class="case-compare__en">Action taken, without naming the procedure.</p>
+                <p class="case-compare__zh" lang="zh-Hant">IDC的報告指出……看好AI手機市況將大爆發</p>
+                <p class="case-compare__en">The outlook sits in IDC’s report.</p>
               </div>
               <div class="case-compare__item case-compare__item--prefer">
                 <p class="case-compare__label">Target (EN)</p>
-                <p class="case-compare__zh">prosecuted</p>
-                <p class="case-compare__en">Formal proceedings the Chinese does not establish.</p>
+                <p class="case-compare__zh">we foresee a significant surge in the AI smartphone market.</p>
+                <p class="case-compare__en">“We foresee” can read as the Group’s forecast.</p>
               </div>
             </div>
             <a class="btn btn--lg" href="language-watchdog.html">Open Language Watchdog</a>
-            <p class="case-card__more"><a href="language-watchdog-nongfu-spring-09633.html">Read the Nongfu Spring (09633) note</a></p>
+            <p class="case-card__more"><a href="language-watchdog-byd-electronic-00285.html">Read the BYD Electronic (00285) note</a></p>
           </article>
         </div>
       </div>
@@ -2221,7 +2245,7 @@
         <div class="reveal">
           <article class="ledger-promo__card">
             <h2 class="ledger-promo__title" id="call-the-ledger-title">Call the Ledger <span class="ledger-promo__beta">Beta</span></h2>
-            <p class="ledger-promo__pitch">LedgerLex is a specialist financial language studio with tools built on the desk. Call the Ledger is the browser tool we built to check figures on a bilingual pack — source and translation PDF or Word files, paired in your browser. All pack data stays on your machine. Nothing is uploaded for the check.</p>
+            <p class="ledger-promo__pitch">Call the Ledger is the browser tool we built to check figures on a bilingual pack — source and translation PDF or Word files, paired in your browser. All pack data stays on your machine. Nothing is uploaded for the check.</p>
             <a class="btn btn--lg" href="figure-checker.html">Try Call the Ledger</a>
           </article>
         </div>
@@ -2234,8 +2258,47 @@
         <div class="reveal">
           <article class="ledger-promo__card">
             <h2 class="ledger-promo__title" id="call-the-gaps-title">Call the Gaps <span class="ledger-promo__beta">Beta</span></h2>
-            <p class="ledger-promo__pitch">LedgerLex is a specialist financial language studio with desk tools for bilingual packs. Call the Gaps runs in the browser: it calls text gaps — inserts, deletes, and moves — across the precedent and the newer one as PDF or Word files. All pack data stays on your machine. Nothing is uploaded for the check.</p>
+            <p class="ledger-promo__pitch">Call the Gaps runs in the browser: it calls text gaps — inserts, deletes, and moves — across the precedent and the later file as PDF or Word files. All pack data stays on your machine. Nothing is uploaded for the check.</p>
             <a class="btn btn--lg" href="call-the-gaps.html">Try Call the Gaps</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desk tool: Board meeting heat map -->
+    <section class="section" id="board-meeting-heatmap" aria-labelledby="board-meeting-heatmap-title">
+      <div class="wrap">
+        <div class="reveal">
+          <article class="ledger-promo__card">
+            <h2 class="ledger-promo__title" id="board-meeting-heatmap-title">Board meeting heat map <span class="ledger-promo__beta">Beta</span></h2>
+            <p class="ledger-promo__pitch">Printer and ops view of upcoming HKEX board meeting intensity. Spot busy days across Main and GEM at a glance. The calendar is a published snapshot; always check issuer announcements yourself.</p>
+            <a class="btn btn--lg" href="board-meeting-heatmap.html">Open Board meeting heat map</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desk tool: Printer index -->
+    <section class="section" id="printer-index" aria-labelledby="printer-index-title">
+      <div class="wrap">
+        <div class="reveal">
+          <article class="ledger-promo__card">
+            <h2 class="ledger-promo__title" id="printer-index-title">Printer index <span class="ledger-promo__beta">Beta</span></h2>
+            <p class="ledger-promo__pitch">A working list of Hong Kong financial printers, with website and telephone for each. Keep it to hand when you need a printer’s contact details quickly. The list is in no particular order, and it is not exhaustive, an endorsement, or a ranking.</p>
+            <a class="btn btn--lg" href="printer-index.html">Open Printer index</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desk tool: Bilingual filings -->
+    <section class="section" id="bilingual-filings" aria-labelledby="bilingual-filings-title">
+      <div class="wrap">
+        <div class="reveal">
+          <article class="ledger-promo__card">
+            <h2 class="ledger-promo__title" id="bilingual-filings-title">Bilingual filings <span class="ledger-promo__beta">Beta</span></h2>
+            <p class="ledger-promo__pitch">Designed for production teams, including translators, for easy retrieval of paired English and Traditional Chinese HKEXnews filings. Search a Hong Kong issuer, open its headline types, and launch both PDFs together when they pair. Confirm against HKEXnews before you rely on a filing.</p>
+            <a class="btn btn--lg" href="bilingual-hkex-filings.html">Open Bilingual filings</a>
           </article>
         </div>
       </div>
@@ -2250,12 +2313,12 @@
           <div class="split">
             <article class="card">
               <h3>The difference</h3>
-              <p>Specialist desk, not a generalist agency queue.</p>
+              <p>A specialist studio, not a generalist agency queue.</p>
               <ul>
                 <li>MTPE tier translation as the working standard</li>
-                <li>Boutique judgment on market metaphors</li>
-                <li>House voice that holds across the cycle</li>
-                <li>Specialist financial desk, not generalist coverage</li>
+                <li>Careful judgment on market metaphors</li>
+                <li>One consistent voice across every document</li>
+                <li>Financial documents as the specialism, not a sideline</li>
               </ul>
             </article>
             <article class="card">
@@ -2280,12 +2343,12 @@
           <h2 class="section-title" id="faq-title">Questions before you send a brief</h2>
           <div class="faq-list">
             <details class="faq-item">
-              <summary>What kind of desk is LedgerLex?</summary>
-              <p class="faq-a">A specialist financial language studio, not a generalist agency. Ten years on the desk. Boutique judgment for market storytelling that has to hold under scrutiny.</p>
+              <summary>What kind of studio is LedgerLex?</summary>
+              <p class="faq-a">A specialist financial language studio, not a generalist agency, with ten years in financial translation. We focus on documents that investors and regulators read closely.</p>
             </details>
             <details class="faq-item">
-              <summary>Which languages does the desk cover?</summary>
-              <p class="faq-a">Financial storytelling that never drops a language. Share the language pair in your brief and we confirm coverage with the quote.</p>
+              <summary>Which languages do you cover?</summary>
+              <p class="faq-a">Tell us the language pair in your brief and we confirm coverage with the quote.</p>
             </details>
             <details class="faq-item">
               <summary>How fast is turnaround?</summary>
@@ -2293,11 +2356,11 @@
             </details>
             <details class="faq-item">
               <summary>What is the short pilot?</summary>
-              <p class="faq-a">A short pilot on a live job, with no fee for that pilot slice, so you can feel the house voice before a larger engagement.</p>
+              <p class="faq-a">A short pilot on a live job, with no fee for that pilot, so you can judge our work before a larger engagement.</p>
             </details>
             <details class="faq-item">
               <summary>How is confidentiality handled?</summary>
-              <p class="faq-a">Material stays inside the desk workflow. NDAs and client confidentiality terms are available before files move. Ask when you engage.</p>
+              <p class="faq-a">Material stays within our own workflow. NDAs and client confidentiality terms are available before files move. Ask when you engage.</p>
             </details>
             <details class="faq-item">
               <summary>How does pricing work?</summary>
@@ -2316,7 +2379,7 @@
           <div class="final-cta__actions">
             <a class="btn btn--lg" href="mailto:elite@ledgerlexlanguagestudio.com?subject=Studio%20enquiry">Engage the Studio</a>
           </div>
-          <p class="final-cta__note">No fee for the pilot slice on a live job.</p>
+          <p class="final-cta__note">No fee for the short pilot on a live job.</p>
         </div>
       </div>
     </section>
@@ -2342,10 +2405,12 @@
           <a href="#language-watchdog">Language Watchdog</a>
           <a href="#call-the-ledger">Call the Ledger</a>
           <a href="#call-the-gaps">Call the Gaps</a>
+          <a href="#board-meeting-heatmap">Board meeting heat map</a>
+          <a href="#printer-index">Printer index</a>
+          <a href="#bilingual-filings">Bilingual filings</a>
           <a href="#pricing">Pricing</a>
           <a href="#faq">FAQ</a>
           <a href="#engage">Engage the Studio</a>
-          <a href="board-meeting-heatmap.html">Board meeting heat map</a>
           </div>
         </div>
         <div class="site-footer__map-group">
@@ -2354,6 +2419,8 @@
             <a href="figure-checker.html">Call the Ledger <span class="nav-beta">Beta</span></a>
             <a href="call-the-gaps.html">Call the Gaps <span class="nav-beta">Beta</span></a>
             <a href="board-meeting-heatmap.html">Board meeting heat map <span class="nav-beta">Beta</span></a>
+            <a href="printer-index.html">Printer index <span class="nav-beta">Beta</span></a>
+            <a href="bilingual-hkex-filings.html">Bilingual filings <span class="nav-beta">Beta</span></a>
           </div>
         </div>
         <div class="site-footer__map-group">

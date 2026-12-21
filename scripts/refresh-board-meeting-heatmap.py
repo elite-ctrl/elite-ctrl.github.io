@@ -14,14 +14,19 @@ If that payload matches what is already on the page, the file is left untouched
 purpose/period, or an empty list exits before any write so the page cannot be
 wiped to zero meetings.
 
+The privacy-note frequency sentence ("It is updated every two weeks around
+08:30 (Hong Kong time).") is not a snapshot date. A write that changes it,
+or any other copy outside DATA and the two snapshot phrases, is refused.
+
 Local use:
   python3 scripts/refresh-board-meeting-heatmap.py
   python3 scripts/refresh-board-meeting-heatmap.py --dry-run
   python3 scripts/refresh-board-meeting-heatmap.py --self-test
 
-The weekday job that calls this script is
+The fortnightly job that calls this script is
 .github/workflows/refresh-board-meeting-heatmap.yml
-(00:30 UTC = 08:30 Asia/Hong_Kong, Monday–Friday, plus workflow_dispatch).
+(Tuesday 00:30 UTC = 08:30 Asia/Hong_Kong on even ISO weeks, plus
+workflow_dispatch, which always refreshes).
 """
 
 from __future__ import annotations
@@ -110,6 +115,25 @@ CN_DIGITS = {
     "七": 7,
     "八": 8,
     "九": 9,
+}
+
+# Compact year + quarter on HKEX BMN pages: 2026年第三季 / 2026年第三季度 / 2026年首季.
+# The English BMN page prints "THIRD QUARTER 2026"; the heat map uses sentence case.
+QUARTER_ORDINALS = {
+    "一": 1,
+    "二": 2,
+    "三": 3,
+    "四": 4,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+}
+QUARTER_EN = {
+    1: "First quarter",
+    2: "Second quarter",
+    3: "Third quarter",
+    4: "Fourth quarter",
 }
 
 USER_AGENT = (
@@ -295,6 +319,15 @@ def map_period(period_zh: str) -> str:
     if match:
         shown = match.group(1) or match.group(2)
         return f"Year ended {shown}"
+
+    match = re.fullmatch(r"(\d{4})年(?:第([一二三四1-4])|首)季度?", text)
+    if match:
+        year = int(match.group(1))
+        if not 1990 <= year <= 2099:
+            fail(f"unexpected period year in {period_zh!r}")
+        token = match.group(2)
+        quarter = 1 if token is None else QUARTER_ORDINALS[token]
+        return f"{QUARTER_EN[quarter]} {year}"
 
     fail(f"unknown period {period_zh!r}")
 
@@ -668,7 +701,8 @@ def _sample_heatmap(meetings: list[dict], long_date: str) -> str:
         f"Snapshot {long_date}.</p>\n"
         "<p>Stock code watchlist</p>\n"
         "<p>Call the Gaps stays put. "
-        f"This page shows a published snapshot dated {long_date}.</p>\n"
+        f"This page shows a published snapshot dated {long_date}. "
+        "It is updated every two weeks around 08:30 (Hong Kong time).</p>\n"
         "<script>\n"
         f"const DATA = {blob};\n"
         "const BUCKETS = "
@@ -691,6 +725,14 @@ def self_test() -> None:
     assert map_period("截至31/12/25止十二個月") == "12 months ended 31/12/25"
     assert map_period("截至31/03/26止1個月") == "1 month ended 31/03/26"
     assert map_period("截至３０／０９／２６止９個月") == "9 months ended 30/09/26"
+    assert map_period("2026年第三季") == "Third quarter 2026"
+    assert map_period("2026年第三季度") == "Third quarter 2026"
+    assert map_period("2026年第一季") == "First quarter 2026"
+    assert map_period("2026年第二季") == "Second quarter 2026"
+    assert map_period("2026年第四季") == "Fourth quarter 2026"
+    assert map_period("2026年首季") == "First quarter 2026"
+    assert map_period("2026年第3季") == "Third quarter 2026"
+    assert map_period("２０２６年第三季") == "Third quarter 2026"
     try:
         map_period("不適用")
     except RefreshError:
@@ -703,6 +745,12 @@ def self_test() -> None:
         pass
     else:
         raise AssertionError("unparsed Chinese count should fail closed")
+    try:
+        map_period("2026年第五季")
+    except RefreshError:
+        pass
+    else:
+        raise AssertionError("out-of-range Chinese quarter should fail")
 
     expected = {
         "股息": ("Dividend", "Dividend"),
@@ -777,6 +825,13 @@ def self_test() -> None:
     assert broken_rows[0]["date"] == "2026-11-09"
     assert parse_list_date(broken_header, "Main") == "2026-11-06"
 
+    quarter_rows = parse_meetings(
+        _sample_page("06/11/2026", [("27/11/2026", "美團－Ｗ", "3690", "業績", "2026年第三季")]),
+        "Main",
+    )
+    assert quarter_rows[0]["period"] == "Third quarter 2026"
+    assert quarter_rows[0]["purposeEn"] == "Results"
+
     heatmap_meetings = []
     for row in meetings:
         copied = dict(row)
@@ -807,7 +862,11 @@ def self_test() -> None:
         main_path.write_text(
             _sample_page(
                 "11/11/2026",
-                base_rows + [("12/11/2026", "新公司", "1", "末期業績/股息", "年度30/06/26")],
+                base_rows
+                + [
+                    ("12/11/2026", "新公司", "1", "末期業績/股息", "年度30/06/26"),
+                    ("27/11/2026", "美團－Ｗ", "3690", "業績", "2026年第三季"),
+                ],
             ),
             encoding="utf-8",
         )
@@ -821,15 +880,17 @@ def self_test() -> None:
         updated = html_path.read_text(encoding="utf-8")
         assert "Snapshot 11 November 2026." in updated
         assert "published snapshot dated 11 November 2026." in updated
+        assert updated.count("It is updated every two weeks around 08:30 (Hong Kong time).") == 1
         assert "Call the Ledger" in updated
         assert "Call the Gaps" in updated
         assert "Stock code watchlist" in updated
         assert "新公司" in updated
         assert "Year ended 30/06/26" in updated
+        assert "Third quarter 2026" in updated
         assert "const BUCKETS = " in updated
         payload = data_span(updated)[2]
         assert payload["sourceDate"] == "2026-11-11"
-        assert len(payload["meetings"]) == 4
+        assert len(payload["meetings"]) == 5
 
         # Empty and challenge pages must fail without a further write.
         sealed = html_path.read_text(encoding="utf-8")
@@ -865,6 +926,23 @@ def self_test() -> None:
         else:
             raise AssertionError("unknown purpose should fail")
         assert html_path.read_text(encoding="utf-8") == sealed
+
+    # The live page's frequency sentence must survive a snapshot-date rewrite.
+    # build_html is in memory only; this must not touch the published file.
+    frequency = "It is updated every two weeks around 08:30 (Hong Kong time)."
+    live_path = DEFAULT_HTML
+    live = live_path.read_text(encoding="utf-8")
+    if live.count(frequency) != 1:
+        raise AssertionError("frequency sentence must appear once on the live page")
+    patched = build_html(live, load_existing(live), "2030-01-08")
+    if patched.count(frequency) != 1:
+        raise AssertionError("refresh dropped the frequency sentence")
+    if "Snapshot 8 January 2030" not in patched:
+        raise AssertionError("intro snapshot date was not rewritten in memory")
+    if "published snapshot dated 8 January 2030" not in patched:
+        raise AssertionError("privacy-note snapshot date was not rewritten in memory")
+    if live_path.read_text(encoding="utf-8") != live:
+        raise AssertionError("self-test wrote the live page")
 
     log("self-test ok")
 

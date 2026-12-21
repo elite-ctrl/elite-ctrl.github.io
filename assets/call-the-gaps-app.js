@@ -1,8 +1,41 @@
 (function () {
   "use strict";
 
-  if (typeof pdfjsLib !== "undefined") {
-    pdfjsLib.GlobalWorkerOptions.workerSrc = "/assets/pdfjs/pdf.worker.min.js";
+  var readerSrc = {
+    pdf: "/assets/pdfjs/pdf.min.js",
+    docx: "/assets/mammoth/mammoth.browser.min.js"
+  };
+  var readerLoad = {};
+  function ensureReader(kind) {
+    if (kind === "pdf" && typeof pdfjsLib !== "undefined") {
+      pdfjsLib.GlobalWorkerOptions.workerSrc = "/assets/pdfjs/pdf.worker.min.js";
+      return Promise.resolve();
+    }
+    if (kind === "docx" && typeof mammoth !== "undefined") return Promise.resolve();
+    var src = readerSrc[kind];
+    var missing = kind === "docx" ? "word-reader-missing" : "reader-missing";
+    if (!src) return Promise.reject(new Error(missing));
+    if (!readerLoad[kind]) {
+      readerLoad[kind] = new Promise(function (resolve, reject) {
+        var script = document.createElement("script");
+        script.src = src;
+        script.async = true;
+        script.onload = function () { resolve(); };
+        script.onerror = function () {
+          readerLoad[kind] = null;
+          reject(new Error(missing));
+        };
+        document.head.appendChild(script);
+      });
+    }
+    return readerLoad[kind].then(function () {
+      if (kind === "pdf") {
+        if (typeof pdfjsLib === "undefined") throw new Error("reader-missing");
+        pdfjsLib.GlobalWorkerOptions.workerSrc = "/assets/pdfjs/pdf.worker.min.js";
+        return;
+      }
+      if (typeof mammoth === "undefined") throw new Error("word-reader-missing");
+    });
   }
 
   var $ = function (id) { return document.getElementById(id); };
@@ -59,7 +92,7 @@
     noteEl.textContent =
       "Precedent: " +
       structureCountLabel(a) +
-      ". Newer one: " +
+      ". Later file: " +
       structureCountLabel(b) +
       ". Unequal pagination or layout between languages and formats is normal on HK bilingual packs — the check compares the full text of both files, not page by page.";
     noteEl.hidden = false;
@@ -577,12 +610,12 @@
       return;
     }
     if (!texts.src.trim() || !texts.tgt.trim()) {
-      var msg = "Upload precedent and newer-one files (PDF or Word) to compare.";
+      var msg = "Upload the precedent and the later file (PDF or Word) to compare.";
       if ((texts.src.trim() && !texts.tgt.trim()) || (!texts.src.trim() && texts.tgt.trim())) {
-        msg = texts.src.trim() ? "Upload the newer one to compare." : "Upload the precedent to compare.";
+        msg = texts.src.trim() ? "Upload the later file to compare." : "Upload the precedent to compare.";
       }
       if (statusError.src || statusError.tgt) {
-        msg = "Choose a readable PDF or Word (.docx) file for both precedent and newer one to compare.";
+        msg = "Choose a readable PDF or Word (.docx) file for both the precedent and the later file to compare.";
       }
       el.innerHTML = '<p class="empty">' + msg + "</p>";
       lastResult = null;
@@ -599,7 +632,7 @@
     h += "</aside>";
     h += '<div class="diff-panes">';
     h += '<div class="diff-pane"><h2 class="diff-pane__title">Precedent</h2><div class="diff-pane__body" id="srcView">' + renderPane(r.segments, "src") + "</div></div>";
-    h += '<div class="diff-pane"><h2 class="diff-pane__title">Newer one</h2><div class="diff-pane__body" id="tgtView">' + renderPane(r.segments, "tgt") + "</div></div>";
+    h += '<div class="diff-pane"><h2 class="diff-pane__title">Later file</h2><div class="diff-pane__body" id="tgtView">' + renderPane(r.segments, "tgt") + "</div></div>";
     h += "</div></div>";
     h += errorStripHtml(r.changes);
     el.innerHTML = h;
@@ -640,19 +673,19 @@
     }
     statusText[side] = kind === "pdf" ? "Reading PDF…" : "Reading Word document…";
     run();
-    var extractPromise;
-    if (kind === "pdf") {
-      extractPromise = extractPdfText(file, function (pageNo, total) {
-        if (job !== jobs[side]) return;
-        statusText[side] = "Reading page " + pageNo + " of " + total + "…";
-        paintStatus();
-        $("results").innerHTML = '<p class="empty">Reading the file…</p>';
-      });
-    } else {
-      extractPromise = extractDocxText(file);
-    }
-    extractPromise.then(function (result) {
-      if (job !== jobs[side]) return;
+    ensureReader(kind).then(function () {
+      if (job !== jobs[side]) return null;
+      if (kind === "pdf") {
+        return extractPdfText(file, function (pageNo, total) {
+          if (job !== jobs[side]) return;
+          statusText[side] = "Reading page " + pageNo + " of " + total + "…";
+          paintStatus();
+          $("results").innerHTML = '<p class="empty">Reading the file…</p>';
+        });
+      }
+      return extractDocxText(file);
+    }).then(function (result) {
+      if (job !== jobs[side] || result == null) return;
       if (!result.text.trim()) {
         statusError[side] = true;
         if (kind === "pdf") {
