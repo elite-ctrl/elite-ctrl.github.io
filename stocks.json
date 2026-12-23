@@ -1,5 +1,5 @@
 {
-  "snapshot": "20 December 2026 (Asia/Hong_Kong)",
+  "snapshot": "23 December 2026 (Asia/Hong_Kong)",
   "note": "SEHK Main Board + GEM equity/ETF universe (codes 00001–09999, excluding 04xxx and 05xxx listed debt, 06000–06029, and 06751–06783 notes). Warrants, options, CBBCs, 1xxxx counters, and coupon tickers such as PRC B2710 are excluded. hasCache is true only when the issuer still has at least one paired filing after the build-time strip. Issuers with no remaining pairs are outside the hasCache universe and are omitted from the per-issuer filings files.",
   "stocks": [
     {
@@ -4891,7 +4891,7 @@
     {
       "c": "00918",
       "i": 2186,
-      "n": "MAJESTIC DRAGON",
+      "n": "MAJESTIC-1000",
       "nt": "龍翼航空科技",
       "hasCache": true
     },
@@ -14418,8 +14418,8 @@
     {
       "c": "03029",
       "i": 1000145060,
-      "n": "GX HS ESG",
-      "nt": "ＧＸ恒生ＥＳＧ",
+      "n": "GX HSI",
+      "nt": "ＧＸ恒指",
       "hasCache": true
     },
     {
@@ -15155,6 +15155,13 @@
       "i": 1000314905,
       "n": "EXCELLAND ROBOT",
       "nt": "優地機器人",
+      "hasCache": true
+    },
+    {
+      "c": "03257",
+      "i": 1000325723,
+      "n": "PRM TECH",
+      "nt": "精實測控",
       "hasCache": true
     },
     {
@@ -16042,8 +16049,8 @@
     {
       "c": "03535",
       "i": 1000297577,
-      "n": "CSOP HKJPCF",
-      "nt": "南方港日現金流",
+      "n": "CSOP HKJPCF&DIV",
+      "nt": "南港日現金流股息",
       "hasCache": true
     },
     {
@@ -16310,6 +16317,13 @@
       "i": 75016,
       "n": "YONGDA AUTO",
       "nt": "永達汽車",
+      "hasCache": true
+    },
+    {
+      "c": "03671",
+      "i": 1000319910,
+      "n": "YOUIBOT",
+      "nt": "優艾智合機器人",
       "hasCache": true
     },
     {
@@ -17244,6 +17258,13 @@
       "hasCache": true
     },
     {
+      "c": "06155",
+      "i": 1000327116,
+      "n": "CVA INNOVATION",
+      "nt": "曦華科技",
+      "hasCache": true
+    },
+    {
       "c": "06157",
       "i": 1000317002,
       "n": "SWL TOUR",
@@ -17612,6 +17633,13 @@
       "i": 1000068053,
       "n": "SINO-OCEAN SERV",
       "nt": "遠洋服務",
+      "hasCache": true
+    },
+    {
+      "c": "06678",
+      "i": 1000327696,
+      "n": "XTX",
+      "nt": "芯天下",
       "hasCache": true
     },
     {
@@ -19703,7 +19731,7 @@
     {
       "c": "08297",
       "i": 150875,
-      "n": "OCEAN STAR-NEW",
+      "n": "OCEAN STAR TECH",
       "nt": "海納星空科技",
       "hasCache": true
     },
@@ -20676,8 +20704,8 @@
     {
       "c": "08645",
       "i": 1000016213,
-      "n": "BYTE META",
-      "nt": "比特元宇宙",
+      "n": "MEKONG SCOMPUTE",
+      "nt": "MEKONG SCOMPUTE",
       "hasCache": true
     },
     {
