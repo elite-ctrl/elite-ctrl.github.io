@@ -1,0 +1,39 @@
+name: Decode cache ship bundle 2026-12-23 (one-off, self-deleting)
+on:
+  push:
+    paths:
+      - "cache-ship/COMPLETE"
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode and unpack the 23 December 2026 cache ship bundle
+        run: |
+          set -euo pipefail
+          find filings -name '*.json.gz' | sort > /tmp/before.txt
+          cat cache-ship/part-*.b64 | base64 -d > /tmp/ship.tar.gz
+          echo "38d4e37dc72e3135773b9b1d7103d8b99618cb8f102c3cc0cf39a6c6176e19cd  /tmp/ship.tar.gz" | sha256sum -c -
+          tar -tzf /tmp/ship.tar.gz | grep '\.json\.gz$' | sort > /tmp/new.txt
+          tar -xzf /tmp/ship.tar.gz
+          comm -23 /tmp/before.txt /tmp/new.txt > /tmp/stale.txt || true
+          while read -r f; do
+            case "$f" in
+              filings/04/04508.json.gz|filings/04/04596.json.gz|filings/05/05834.json.gz) echo "keep $f" ;;
+              *) git rm -q --ignore-unmatch "$f" || rm -f "$f" ;;
+            esac
+          done < /tmp/stale.txt
+          rm -rf cache-ship
+          git rm -q .github/workflows/decode-cache-ship-20261223.yml
+          count="$(find filings -name '*.json.gz' | wc -l)"
+          echo "filings files: $count"
+          test "$count" = "3083"
+          grep -q '"issuerCount": 3080' cache-meta.json
+          grep -q '"pairCount": 268495' cache-meta.json
+          git add -A cache-meta.json stocks.json tiers.json filings
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh bilingual HKEX filings cache (23 December 2026)"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
