@@ -1,5 +1,5 @@
 {
-  "snapshot": "23 December 2026 (Asia/Hong_Kong)",
+  "snapshot": "27 December 2026 (Asia/Hong_Kong)",
   "note": "SEHK Main Board + GEM equity/ETF universe (codes 00001–09999, excluding 04xxx and 05xxx listed debt, 06000–06029, and 06751–06783 notes). Warrants, options, CBBCs, 1xxxx counters, and coupon tickers such as PRC B2710 are excluded. hasCache is true only when the issuer still has at least one paired filing after the build-time strip. Issuers with no remaining pairs are outside the hasCache universe and are omitted from the per-issuer filings files.",
   "stocks": [
     {
@@ -10426,6 +10426,13 @@
       "hasCache": true
     },
     {
+      "c": "01998",
+      "i": 1000327914,
+      "n": "GOLDROCK FINTEC",
+      "nt": "金鼎金融科技",
+      "hasCache": true
+    },
+    {
       "c": "01999",
       "i": 45985,
       "n": "MAN WAH HLDGS",
@@ -16824,6 +16831,13 @@
       "hasCache": true
     },
     {
+      "c": "03927",
+      "i": 1000328090,
+      "n": "TRADEGO",
+      "nt": "捷利交易寶",
+      "hasCache": true
+    },
+    {
       "c": "03928",
       "i": 1000008489,
       "n": "CHINA NEXT-GEN",
@@ -21803,7 +21817,7 @@
     {
       "c": "09893",
       "i": 1000247350,
-      "n": "PIZU HOLDINGS",
+      "n": "PIZU HOLD-2K",
       "nt": "比優控股",
       "hasCache": true
     },
