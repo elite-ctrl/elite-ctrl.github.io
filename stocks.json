@@ -1,5 +1,5 @@
 {
-  "snapshot": "27 December 2026 (Asia/Hong_Kong)",
+  "snapshot": "30 December 2026 (Asia/Hong_Kong)",
   "note": "SEHK Main Board + GEM equity/ETF universe (codes 00001–09999, excluding 04xxx and 05xxx listed debt, 06000–06029, and 06751–06783 notes). Warrants, options, CBBCs, 1xxxx counters, and coupon tickers such as PRC B2710 are excluded. hasCache is true only when the issuer still has at least one paired filing after the build-time strip. Issuers with no remaining pairs are outside the hasCache universe and are omitted from the per-issuer filings files.",
   "stocks": [
     {
@@ -306,7 +306,7 @@
     {
       "c": "00053",
       "i": 83,
-      "n": "GUOCO GP-100",
+      "n": "GUOCO GROUP",
       "nt": "國浩集團",
       "hasCache": true
     },
@@ -1846,7 +1846,7 @@
     {
       "c": "00325",
       "i": 1000243888,
-      "n": "BLOKS",
+      "n": "BLOKS-100",
       "nt": "布魯可",
       "hasCache": true
     },
@@ -1993,7 +1993,7 @@
     {
       "c": "00348",
       "i": 648,
-      "n": "CHINAHEALTHWISE",
+      "n": "CHEALTHWISE-NEW",
       "nt": "中國智能健康",
       "hasCache": true
     },
@@ -7488,7 +7488,7 @@
     {
       "c": "01440",
       "i": 1000070839,
-      "n": "STAR SHINE-NEW",
+      "n": "STAR SHINE HLDG",
       "nt": "應星控股",
       "hasCache": true
     },
@@ -7951,7 +7951,7 @@
       "c": "01543",
       "i": 134802,
       "n": "JOIN-SHARE",
-      "nt": "中盈盛達融資擔保",
+      "nt": "中盈盛達投資集團",
       "hasCache": true
     },
     {
@@ -8853,7 +8853,7 @@
     {
       "c": "01719",
       "i": 174578,
-      "n": "CIL GROUP-10K",
+      "n": "CIL GROUP",
       "nt": "中國通商集團",
       "hasCache": true
     },
@@ -13977,8 +13977,8 @@
     {
       "c": "02814",
       "i": 1000095042,
-      "n": "SAMSUNG FANG",
-      "nt": "三星ＦＡＮＧ",
+      "n": "SSUSBIGTECH10",
+      "nt": "三星美科十強",
       "hasCache": true
     },
     {
@@ -14178,13 +14178,6 @@
       "hasCache": true
     },
     {
-      "c": "02848",
-      "i": 26654,
-      "n": "TRMSCIKOREA",
-      "nt": "ＴＲ 韓國",
-      "hasCache": true
-    },
-    {
       "c": "02858",
       "i": 166831,
       "n": "YIXIN",
@@ -14360,13 +14353,6 @@
       "hasCache": true
     },
     {
-      "c": "03007",
-      "i": 26655,
-      "n": "TR MSCI CHINA A",
-      "nt": "TRMSCI中國",
-      "hasCache": true
-    },
-    {
       "c": "03008",
       "i": 1000221537,
       "n": "BOS HSK BTC",
@@ -14400,20 +14386,6 @@
       "n": "GXCOPPERMINER",
       "nt": "ＧＸ銅礦產業",
       "hasCache": true
-    },
-    {
-      "c": "03015",
-      "i": 26653,
-      "n": "X TRNIFTY50",
-      "nt": "ＸＴＲＮ５０印度",
-      "hasCache": true
-    },
-    {
-      "c": "03020",
-      "i": 26651,
-      "n": "X TRMSCIUSA",
-      "nt": "ＸＴＲ 美國",
-      "hasCache": false
     },
     {
       "c": "03024",
@@ -14463,13 +14435,6 @@
       "n": "CSOP NASDAQ100",
       "nt": "南方納指一百",
       "hasCache": true
-    },
-    {
-      "c": "03036",
-      "i": 26652,
-      "n": "TRMSCITAIWAN",
-      "nt": "ＴＲ 台灣",
-      "hasCache": false
     },
     {
       "c": "03037",
@@ -14651,13 +14616,6 @@
       "i": 136298,
       "n": "CAM NASDAQ100",
       "nt": "華夏納指",
-      "hasCache": true
-    },
-    {
-      "c": "03087",
-      "i": 26650,
-      "n": "X TRVIET",
-      "nt": "ＸＴＲ 越南",
       "hasCache": true
     },
     {
@@ -16019,6 +15977,13 @@
       "hasCache": true
     },
     {
+      "c": "03515",
+      "i": 1000328089,
+      "n": "A PANDO ROBOT",
+      "nt": "Ａ潘渡機器人",
+      "hasCache": true
+    },
+    {
       "c": "03516",
       "i": 1000316830,
       "n": "BOS HKKRSEMI",
@@ -16828,6 +16793,13 @@
       "i": 166830,
       "n": "GOLDENPOWER",
       "nt": "金力集團",
+      "hasCache": true
+    },
+    {
+      "c": "03921",
+      "i": 1000328178,
+      "n": "HAOTE TECH",
+      "nt": "豪特科技",
       "hasCache": true
     },
     {
@@ -21579,8 +21551,8 @@
     {
       "c": "09814",
       "i": 1000095045,
-      "n": "SAMSUNG FANG-U",
-      "nt": "三星ＦＡＮＧ－Ｕ",
+      "n": "SSUSBIGTECH10-U",
+      "nt": "三星美科十強－Ｕ",
       "hasCache": false
     },
     {
